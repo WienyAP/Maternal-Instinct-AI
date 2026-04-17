@@ -17,3 +17,4 @@ CI: GitHub Actions
 Requirements for publishing
 - Set up secrets in your GitHub repository: `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` (your Docker Hub access token).
 - Ensure repository `Workflows permissions` allow `Read and write permissions` for `Contents` and `Packages`.
+
